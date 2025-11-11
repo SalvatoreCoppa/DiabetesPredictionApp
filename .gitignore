@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# File specifici di PyCharm
+.idea/
+
+# File di ambiente virtuale
+venv/
+.venv/
+env/
+.env
+*.env
+
+# File e cartelle generate dall'app
+logs/
+models/
+README.pdf
+
+# File locali/cache specifici
+.cadence/
+anaconda_projects/
+
+# File di sistema operativo
+.DS_Store
+Thumbs.db
